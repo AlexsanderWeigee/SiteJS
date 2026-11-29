@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<header class="cabecalho">
+    <nav>
+        <ul>
+            <li>
+                <a href="#inicio">Início</a>
+            </li>
+            <li>
+                <a href="#front-end">Front-End</a>
+            </li>
+
+            <li>
+                <a href="#historia">História</a>
+            </li>
+
+            <li>
+                <a href="#jogo">Jogo</a>
+            </li>
+            <li>
+                <a href="#quiz">Quiz</a>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+<body>
+    <main>
+        <section id="inicio">
+            <h1>Seja bem vindo ao JS</h1>
+            <figure>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV1_Q0yBS6MUq9hOJEXEHpWQoKWsq-w97UgKSRq05Mfg&s=10"
+                    alt="Banner JS">
+                <figcaption>Conhecendo JS</figcaption>
+            </figure>
+            <div class="textos">
+                <h1>Introdução ao JS</h1>
+                <div class="textos__texto">
+                    <p>
+                        Apesar do nome, JavaScript só se relaciona com Java no sentido em que
+                        ambos compartilham algumas semelhanças sintáticas. <br><br>
+                        Em seu desenvolvimento inicial, a sintaxe do JavaScript era vagamente inspirada na sintaxe do
+                        Java e
+                        chamada de "LiveScript" quando ele pela primeira vez lançado em uma versão beta do Netscape
+                        Navigator em
+                        1995, ambos alinhados com algumas das outras ofertas nomeadas do Netscape e como uma referência
+                        ao fato
+                        de que ele é executado "ao vivo" no navegador. A Microsoft lançou sua própria implementação de
+                        JavaScript, "JScript", pouco tempo depois, com o Internet Explorer 3.0. <br><br>
+                        O Netscape enviou esse trabalho inicial para Ecma International, uma organização que desenvolve
+                        e publica padrões técnicos, para formalizar e detalhar como essa linguagem de script deve ser
+                        entendida por outros navegadores. Em 1997, a Ecma fez o lançamento internacional do ECMA-262,
+                        padronizando a primeira versão de uma linguagem de script chamada ECMAScript. ECMAScript é o
+                        padrão que
+                        informa a criação de linguagens de script mais específicas, como o já extinto JScript da
+                        Microsoft,
+                        o Floodlight da Adobe e o próprio JavaScript. <br><br>
+                        Essa distinção é importante ao discutir aspectos e características específicos do JavaScript.
+                        "ES5"
+                        refere-se à primeira versão principal com controle de versão do padrão ECMAScript em 2009.
+                        <br><br>
+                        "ES6" (ES2015) é uma abreviação da sexta edição do ECMAScript, lançada em 2015, à qual se
+                        seguiram
+                        novas edições anuais referidas por anos como "ES2016" ou "ES2017".
+                    </p>
+                </div>
+
+                <h1>Regras básicas</h1>
+                <div class="textos__texto">
+                    <p>
+                        Ao contrário das linguagens compiladas, o JavaScript não é traduzido do código escrito por uma
+                        pessoa em um formato que o navegador possa entender, sendo interpretado diretamente como uma
+                        sequência
+                        de caracteres Unicode analisada da esquerda para a direita. O interpretador realiza a análise
+                        léxica
+                        dividindo o script em tokens, caracteres de formato, terminadores de linha, comentários e
+                        espaços em branco.
+                        Os resultados não persistem após recarregar a página, a menos que haja instruções explícitas, e
+                        os
+                        aplicativos são compostos por declarações e expressões.
+                    </p>
+                </div>
+                <div class="textos__texto">
+
+                    <h1>Instruções</h1>
+                    <p>
+                        Uma instrução é uma unidade de código que representa uma ação, devendo ser encerrada por ponto e
+                        vírgula,
+                        embora o recurso de Inserção Automática de Ponto e Vírgula (ASI) possa atuar em quebras de linha
+                        para
+                        evitar erros de sintaxe.
+                    </p>
+                </div>
+
+                <div class="textos__texto">
+                    <h1>Instruções de bloco</h1>
+                    <p>
+                        Uma instrução de bloco agrupa múltiplos comandos e declarações entre chaves ({}), sendo
+                        frequentemente
+                        utilizada em estruturas de controle de fluxo como o comando if.
+                    </p>
+                </div>
+            </div>
+            <h1>Fonte: <a href="https://web.dev/learn/javascript/introduction?hl=pt-br" target="_blank"
+                    rel="noopener noreferrer">web.dev</a></h1> <br><br>
+        </section>
+
+        <section id="front-end">
+            <h1>Front-End</h1>
+            <figure>
+                <img src="https://betrybe.com/programacao/curso-front-end/assets/og-image-formacao-front-end.jpg"
+                    alt="Imagem de Front-End">
+                <figcaption>Front-End</figcaption>
+            </figure>
+            <h1>Uma Breve História: De Mocha a JavaScript</h1>
+            <div class="textos">
+                <div class="textos__texto">
+                    <p>
+                        O JavaScript foi criado em 1995 por Brendan Eich enquanto trabalhava na Netscape Communications.
+                        Curiosamente, ele desenvolveu a primeira versão da linguagem em apenas 10 dias. <br><br>
+
+                        Originalmente chamado de Mocha, depois LiveScript, foi finalmente renomeado para JavaScript como
+                        uma
+                        jogada de marketing para capitalizar a popularidade da linguagem Java na época, embora as duas
+                        não
+                        tenham uma relação direta. <br><br>
+
+                        Para evitar que a linguagem se fragmentasse em diferentes versões incompatíveis entre os
+                        navegadores, a
+                        Netscape submeteu o JavaScript à Ecma International, uma organização de padronização. <br><br>
+
+                        Isso resultou na criação do padrão ECMAScript, que hoje serve como a especificação oficial da
+                        linguagem.
+                        O JavaScript que usamos é, na verdade, uma implementação desse padrão. <br><br>
+                    </p>
+                </div>
+                <div class="textos__texto">
+                    <h1>A Trindade da Web: HTML, CSS e JavaScript</h1>
+                    <p>
+                        Para entender o papel do JavaScript, imagine que estamos construindo uma casa:
+                    </p>
+                    <ul class="lista">
+                        <li class="listas">
+                            HTML (Estrutura): São as paredes, o chão e o teto. Ele define onde fica o título, os
+                            parágrafos
+                            e as imagens.
+                        </li>
+                        <li class="listas">
+                            CSS (Estilo): É a pintura, o acabamento e a decoração. Ele define as cores, as fontes e onde
+                            cada item será colocado.
+                        </li>
+                        <li class="listas">
+                            JavaScript (Comportamento): É a automação da casa. É o que faz a lâmpada ligar quando o
+                            interruptor é pressionado, o que faz a temperatura do chuveiro aumentar ao mudar o botão de
+                            posição, ou o que abre a porta da garagem com um controle remoto.
+                        </li>
+                    </ul>
+                </div>
+                <div class="textos__texto">
+                    <h1>O que o JavaScript faz na prática?</h1>
+                    <p>
+                        Sem JavaScript, um site é apenas um documento estático. Com ele, você pode criar interatividade.
+                        Algumas das funções mais comuns do JS no front-end são:
+                    </p>
+                    <ul class="lista">
+                        <li class="listas">
+                            Manipulação do DOM: Alterar o conteúdo ou o estilo de um elemento HTML após a página já ter
+                            carregado.
+                        </li>
+                        <li class="listas">
+                            Reação a Eventos: Responder a cliques do mouse, teclas pressionadas, movimentos de scroll,
+                            etc.
+                        </li>
+                        <li class="listas">
+                            Validação de Formulários: Avisar o usuário que o e-mail está errado antes mesmo de ele
+                            enviar os dados.
+                        </li>
+                        <li class="listas">
+                            Comunicação com APIs: Buscar informações externas (como a previsão do tempo) sem precisar
+                            recarregar a página inteira.
+                        </li>
+                        <li class="listas">
+                            Animações e Efeitos Visuais: Criar animações complexas que vão além do que o CSS pode fazer
+                            sozinho.
+                        </li>
+                    </ul>
+                </div>
+                <div class="textos__texto">
+                    <h1>Entendendo o DOM (Document Object Model)</h1>
+                    <p>
+                        Quando um navegador carrega uma página web, ele cria uma representação do documento HTML em
+                        memória. <br> Essa representação é chamada de Document Object Model (DOM). <br> O DOM organiza a
+                        página
+                        como uma árvore de objetos (ou nós), onde cada elemento, atributo e texto do HTML é um nó.
+                        <br><br>
+
+                        O JavaScript pode acessar e manipular essa árvore de nós para alterar dinamicamente a estrutura,
+                        o estilo e o conteúdo da página. É por meio do DOM que o JavaScript consegue conversar com o
+                        HTML. <br><br>
+                    </p>
+                </div>
+            </div>
+            <h1>Fonte: <a
+                    href="https://www.devmedia.com.br/o-papel-do-javascript-no-front-end-dando-vida-a-sua-pagina-web/44621"
+                    target="_blank" rel="noopener noreferrer"><strong>DEV</strong>MEDIA</a></h1>
+        </section>
+
+        <section id="historia">
+            <h1>História</h1>
+            <figure>
+                <img src="https://miro.medium.com/v2/resize:fit:1400/1*sb748UzWj9NEvu28CLv5tg.png"
+                    alt="Imagem da história do Front-End">
+                <figcaption>Histósria do Front-End</figcaption>
+            </figure>
+            <h1>Javascript: o que é, como surgiu e onde utilizar</h1>
+            <div class="textos">
+                <div class="textos__texto">
+                    <h1>O que é Javascript?</h1>
+                    <p>
+                        Javascript é uma linguagem de programação leve que os desenvolvedores usam para criar interações
+                        mais dinâmicas ao desenvolver páginas da Web, aplicativos, servidores, jogos, etc. <br><br>
+
+                        Ele cria elementos para melhorar a interação dos visitantes do site com as páginas da web, como
+                        menus suspensos, gráficos animados e cores de fundo dinâmicas. <br><br>
+
+                        Geralmente o Javascript é usado como complemento às linguagens com HTML, CSS e PHP, mas a
+                        linguagem funciona bem também com CSS na formatação de elementos HTML. No entanto, ainda mantém
+                        a interação do usuário, algo que o CSS não pode fazer sozinho. <br><br>
+                    </p>
+                </div>
+                <div class="textos__texto">
+                    <h1>Como a linguagem surgiu e tornou-se popular na programação?</h1>
+                    <p>
+                        Javascript surgiu em 1995 e foi criada por Brendan Eich, a pedido da empresa Netscape (um dos
+                        primeiros navegadores) com o objetivo de validar formulários HTML. <br> Como os browsers ainda
+                        eram
+                        estéticos, essa linguagem foi revolucionária para a época. <br><br>
+
+                        Em 1996, a Microsoft criou uma linguagem idêntica para ser usada no Internet Explorer. A
+                        Netscape então regularizou a linguagem através da organização internacional ECMA, companhia
+                        especializada em padrões e regras. <br> Com o tempo, a linguagem foi sendo modificada e hoje em
+                        dia é
+                        “Client-side”, ou seja o que ocorre no dispositivo do usuário final, o cliente. Isso inclui o
+                        que o usuário vê, como texto, imagens e o restante da interface, além de todas as ações que um
+                        aplicativo executa no navegador do usuário. <br><br>
+                    </p>
+                </div>
+                <div class="textos__texto">
+                    <h1>Afinal, onde o Javascript pode ser usado?</h1>
+                    <p>
+                        O Javascript é a linguagem mais utilizada para programação de aplicações Web e é suportada pela
+                        maioria dos navegadores (Firefox, Chrome, Edge e Safari) sem que o usuário precise instalar um
+                        plug-in. <br><br>
+
+                        Hoje em dia pode ser utilizada no desenvolvimento do Back-End junto com o Node.JS, um software
+                        de código aberto e multiplataforma e o framework Express, ampliando o campo de atuação de um
+                        desenvolvedor para Full-Stack. <br> Também é utilizado para aplicações em mobiles com uma
+                        infinidade
+                        de frameworks e no desenvolvimento de jogos! <br><br>
+                    </p>
+                </div>
+                <div class="textos__texto">
+                    <h1>Principais vantagens </h1>
+                    <ul class="lista">
+                        <li class="listas">
+                            Simplicidade ‒ tem uma estrutura simples que o torna fácil de aprender e implementar, além
+                            de rodar mais rápido do que algumas outras linguagens. Os erros também são fáceis de
+                            detectar e corrigir.
+                        </li>
+                        <li class="listas">
+                            Velocidade ‒ executa scripts diretamente no navegador da web sem se conectar a um servidor
+                            primeiro ou precisar de um compilador. Além disso, a maioria dos principais navegadores
+                            permite que o JavaScript compile códigos durante a execução do programa.
+                        </li>
+                        <li class="listas">
+                            Versatilidade – é compatível com outras linguagens como PHP, Perl e Java.
+                        </li>
+                        <li class="listas">
+                            Popularidade ‒ muitos recursos e fóruns estão disponíveis para ajudar iniciantes com
+                            habilidades técnicas limitadas.
+                        </li>
+                        <li class="listas">
+                            Carga do servidor ‒ reduz as solicitações enviadas ao servidor. A validação de dados pode
+                            ser feita através do navegador da web e as atualizações se aplicam apenas a determinadas
+                            seções da página da web.
+                        </li>
+                    </ul>
+                </div>
+                <div class="textos__texto">
+                    <h1>Explicando a diferença: Java vs Javascript</h1>
+                    <p>
+                        Java é uma linguagem criado em 1990 pela Sun Microsystems em 1995 e atualmente é mantida pela
+                        Oracle. <br> A linguagem é utilizada para o desenvolvimento de softwares e destinada a
+                        dispositivos
+                        que têm recursos limitados e não são computadores, como tablets. Ela pode ser utilizada em
+                        várias plataformas sem precisar de alteração. <br><br>
+
+                        O Javascript, criado em 1995, é utilizado, principalmente, nas aplicações em páginas web para
+                        deixá-las mais dinâmicas, atrativas e interativas. <br><br>
+
+                        Em conclusão, Javascript é mais utilizado para apps, websites e front-end, enquanto Java é
+                        voltado para back-end e aplicações independentes de outro software. <br><br>
+                    </p>
+                </div>
+            </div>
+            <h1>Fonte: <a href="https://www.resilia.com.br/blog/javascript-o-que-e-como-surgiu-e-onde-utilizar/"
+                    target="_blank" rel="noopener noreferrer">RESILIA</a></h1>
+        </section>
+
+        <section id="jogo">
+            <h1>Jogos</h1>
+            <figure>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnvcCi1UXXUPfzRkKQmZef5gN1BvUlg-6u4TUvJoF62XPvyFv1Xp22I18&s=10"
+                    alt="Imagem de jogo no Front-End">
+                <figcaption>Jogos com JS</figcaption>
+            </figure>
+            <div class="jogos">
+                <a href="https://alexsanderweigee.github.io/Jogo-do-n-mero-secreto/" target="_blank"
+                    rel="noopener noreferrer">
+                    <img src="	https://alexsanderweigee.github.io/Portfolio/Assents/JogoDoNumeroSecreto.png"
+                        alt="Jogo do número secreto">
+                </a>
+                <a href="https://alexsanderweigee.github.io/Amigo-secreto/" target="_blank" rel="noopener noreferrer">
+                    <img src="https://alexsanderweigee.github.io/Portfolio/Assents/JogoDoAmigoSecreto.png"
+                        alt="Amigo Secreto">
+                </a>
+                <a href="https://alexsanderweigee.github.io/Calculadora-de-churrasco/" target="_blank"
+                    rel="noopener noreferrer">
+                    <img src="https://alexsanderweigee.github.io/Portfolio/Assents/CalculadoraDeChurrasco.png"
+                        alt="Calculadora de churrasco">
+                </a>
+            </div>
+        </section>
+
+        <section id="quiz" class="quiz-section">
+            <h1>Quiz de JavaScript: Teste seus conhecimentos</h1>
+            <p>Responda às 10 perguntas baseadas no conteúdo acima. Você precisa acertar pelo menos <strong>7 questões
+                    (Média 7.0)</strong> para ser aprovado!</p>
+
+           
+            <button type="button" id="btn-iniciar" class="btn-quiz" onclick="iniciarQuiz()">Inicializar Quiz</button>
+
+            
+            <form id="quiz-form" class="oculto">
+                <div id="perguntas-container"></div>
+
+                <div class="botoes-acao">
+                    <button type="button" class="btn-quiz" onclick="corrigirQuiz()">Finalizar e Ver Nota</button>
+                    <button type="button" class="btn-quiz btn-reset" onclick="resetarQuiz()">Resetar e Tentar
+                        Novamente</button>
+                </div>
+            </form>
+
+            <div id="resultado-quiz" class="resultado-box"></div>
+        </section>
+
+    </main>
+    <script src="script.js" charset="UTF-8"></script>
+</body>
+<footer class="rodape">
+    <div class="rodape__conteudo">
+        <p><strong>Guia Introdutório de JavaScript</strong> — Estrutura, História e Projetos Práticos.</p>
+        <p>Desenvolvido por <a href="https://alexsanderweigee.github.io/Portfolio/index.html" target="_blank"
+                rel="noopener noreferrer">Alexsander Weige</a> &copy; 2026</p>
+    </div>
+</footer>
+
+</html>
